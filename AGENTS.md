@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## HomePilot architecture
+- Keep each decision module and report in its own TanStack file route; shared navigation and Saathi live in the root Layout.
+- DemoProvider owns versioned browser-local state, loaded after hydration; no backend is needed for this explicitly non-production prototype.
+- Keep deterministic financial, comparison, family and local assistant logic in src/lib/homepilot.ts and cover behavioural rules in src/test/homepilot.test.ts.
+- All project and provider details are illustrative; Saathi is a local knowledge-based demo, never a claim of live generative AI.

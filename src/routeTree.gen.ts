@@ -10,33 +10,115 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ConsensusRouteImport } from './routes/consensus'
+import { Route as DecisionRehearsalRouteImport } from './routes/decision-rehearsal'
+import { Route as FutureproofRouteImport } from './routes/futureproof'
+import { Route as HometwinRouteImport } from './routes/hometwin'
+import { Route as QuoteDnaRouteImport } from './routes/quote-dna'
+import { Route as ReportRouteImport } from './routes/report'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConsensusRoute = ConsensusRouteImport.update({
+  id: '/consensus',
+  path: '/consensus',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DecisionRehearsalRoute = DecisionRehearsalRouteImport.update({
+  id: '/decision-rehearsal',
+  path: '/decision-rehearsal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FutureproofRoute = FutureproofRouteImport.update({
+  id: '/futureproof',
+  path: '/futureproof',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HometwinRoute = HometwinRouteImport.update({
+  id: '/hometwin',
+  path: '/hometwin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuoteDnaRoute = QuoteDnaRouteImport.update({
+  id: '/quote-dna',
+  path: '/quote-dna',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportRoute = ReportRouteImport.update({
+  id: '/report',
+  path: '/report',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/consensus': typeof ConsensusRoute
+  '/decision-rehearsal': typeof DecisionRehearsalRoute
+  '/futureproof': typeof FutureproofRoute
+  '/hometwin': typeof HometwinRoute
+  '/quote-dna': typeof QuoteDnaRoute
+  '/report': typeof ReportRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/consensus': typeof ConsensusRoute
+  '/decision-rehearsal': typeof DecisionRehearsalRoute
+  '/futureproof': typeof FutureproofRoute
+  '/hometwin': typeof HometwinRoute
+  '/quote-dna': typeof QuoteDnaRoute
+  '/report': typeof ReportRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/consensus': typeof ConsensusRoute
+  '/decision-rehearsal': typeof DecisionRehearsalRoute
+  '/futureproof': typeof FutureproofRoute
+  '/hometwin': typeof HometwinRoute
+  '/quote-dna': typeof QuoteDnaRoute
+  '/report': typeof ReportRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/consensus'
+    | '/decision-rehearsal'
+    | '/futureproof'
+    | '/hometwin'
+    | '/quote-dna'
+    | '/report'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/consensus'
+    | '/decision-rehearsal'
+    | '/futureproof'
+    | '/hometwin'
+    | '/quote-dna'
+    | '/report'
+  id:
+    | '__root__'
+    | '/'
+    | '/consensus'
+    | '/decision-rehearsal'
+    | '/futureproof'
+    | '/hometwin'
+    | '/quote-dna'
+    | '/report'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ConsensusRoute: typeof ConsensusRoute
+  DecisionRehearsalRoute: typeof DecisionRehearsalRoute
+  FutureproofRoute: typeof FutureproofRoute
+  HometwinRoute: typeof HometwinRoute
+  QuoteDnaRoute: typeof QuoteDnaRoute
+  ReportRoute: typeof ReportRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +130,59 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/consensus': {
+      id: '/consensus'
+      path: '/consensus'
+      fullPath: '/consensus'
+      preLoaderRoute: typeof ConsensusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/decision-rehearsal': {
+      id: '/decision-rehearsal'
+      path: '/decision-rehearsal'
+      fullPath: '/decision-rehearsal'
+      preLoaderRoute: typeof DecisionRehearsalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/futureproof': {
+      id: '/futureproof'
+      path: '/futureproof'
+      fullPath: '/futureproof'
+      preLoaderRoute: typeof FutureproofRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hometwin': {
+      id: '/hometwin'
+      path: '/hometwin'
+      fullPath: '/hometwin'
+      preLoaderRoute: typeof HometwinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quote-dna': {
+      id: '/quote-dna'
+      path: '/quote-dna'
+      fullPath: '/quote-dna'
+      preLoaderRoute: typeof QuoteDnaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/report': {
+      id: '/report'
+      path: '/report'
+      fullPath: '/report'
+      preLoaderRoute: typeof ReportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ConsensusRoute: ConsensusRoute,
+  DecisionRehearsalRoute: DecisionRehearsalRoute,
+  FutureproofRoute: FutureproofRoute,
+  HometwinRoute: HometwinRoute,
+  QuoteDnaRoute: QuoteDnaRoute,
+  ReportRoute: ReportRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
