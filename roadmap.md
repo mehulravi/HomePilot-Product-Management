@@ -1,6 +1,4 @@
-# HomePilot
-- [x] Create premium home page and shared navigation.
-- [x] Complete five interactive modules with locally saved progress.
-- [x] Add personalised printable report and simulated booking preview.
-- [x] Add multilingual local Saathi assistant.
-- [x] Verify calculations, navigation, persistence and mobile layout.
+# HomePilot final audit
+- [ ] Audit all modules and layouts at 320, 375, 390, 768, 1024 and 1440px.
+- [ ] Fix verified state, report, assistant and layout issues only.
+- [ ] Verify targeted changes, security and deployment readiness.
