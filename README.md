@@ -1,26 +1,73 @@
-# Livspace Homepilot
 
-Implement exactly the screenshot and nothing else
+# HomePilot — Experience Before Commitment
 
-This project was built with [Lovable](https://lovable.dev).
+An independent Product Management case study developed
+for the Livspace internship assignment.
 
-**Live app**: https://livspace-homepilot.lovable.app
+## Live Prototype
 
-## Build with Lovable
+[Explore HomePilot](https://livspace-homepilot.lovable.app/)
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8c85ebfb-df40-4e9a-acb0-7a6e56b1ccc3).
+## Problem Statement
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Homeowners may hesitate to book interior design services
+after receiving their first quotation because of uncertainty
+around costs, quality, value, family preferences and
+financial commitment.
 
-## Development
+## Product Vision
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+HomePilot transforms a static interior quotation into
+an interactive decision-support journey, helping customers
+make informed and confident investment decisions.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Core Features
+
+| Feature | Purpose |
+| --- | --- |
+| FutureProof | Budget planning and cost stress-testing |
+| HomeTwin | Exploring comparable home experiences |
+| Quote DNA | Transparent quotation comparison |
+| Consensus | Collaborative family decision-making |
+| Decision Rehearsal | Simulating post-booking scenarios |
+| Saathi | Multilingual decision-support assistant |
+
+## Proposed Business Impact
+
+| Metric | Baseline | Target |
+| --- | --- | --- |
+| Booking conversion | 20% | 25% |
+| Monthly bookings | 200 | 250 |
+| Monthly booked quote value | ₹12 Cr | ₹15 Cr |
+
+Potential incremental monthly booked quote value: ₹3 Cr.
+
+These figures are proposed targets, not achieved results.
+
+## Product Management Skills
+
+- Customer discovery and scenario analysis
+- Problem identification
+- Root-cause analysis
+- Product strategy
+- Feature prioritisation
+- Interactive prototyping
+- KPI definition
+- A/B testing
+
+## Tools Used
+
+- Lovable — Interactive prototype development
+- ChatGPT — Ideation, illustrative customer scenarios,
+  product analysis and presentation development
+- Gamma — Presentation design exploration
+- GitHub — Source code management
+
+## Research and Project Status
+
+Customer scenarios were used to explore potential pain
+points and formulate product hypotheses.
+
+HomePilot is an independent conceptual prototype, not an
+official Livspace product. Its business impact has not
+been validated through a production experiment.
